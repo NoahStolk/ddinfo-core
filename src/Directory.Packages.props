@@ -10,7 +10,7 @@
 
 	<ItemGroup Label="Test dependencies">
 		<PackageVersion Include="JetBrains.Annotations" Version="2026.2.0"/>
-		<PackageVersion Include="TUnit" Version="1.90.1"/>
+		<PackageVersion Include="TUnit" Version="1.90.6"/>
 	</ItemGroup>
 
 	<ItemGroup Label="Static code analysis">
